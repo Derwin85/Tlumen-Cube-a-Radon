@@ -65,7 +65,7 @@ button.q::after{content:"";position:absolute;inset:-.55rem}legend .q,dt .q{margi
 dialog{border:0;border-radius:12px;padding:1.3rem;width:min(30rem,calc(100vw - 2rem));max-height:80vh;overflow:auto;background:var(--card);color:var(--ink)}dialog::backdrop{background:rgb(0 0 0/.5)}
 dialog h3{margin:.9rem 0 .1rem}dialog p{margin:0}dialog button{margin-top:1.2rem;width:100%}
 .step{font-size:1rem;margin:1rem 0 .5rem;color:var(--accent)}.step+.top{margin-top:.5rem}.out .step{margin:0 0 .3rem}
-.two{align-items:end}.two>div{min-width:0}
+.two{align-items:end}.two>div{min-width:0}.two.up{align-items:start}
 @media (max-width:30rem){.unit .top{gap:.7rem}.unit .leg{flex-basis:3.2rem}dl{font-size:.92rem;gap:.35rem .5rem}dt .q{margin-left:.2rem;width:1.15rem;height:1.15rem}}
 .joke{margin-top:.6rem;padding-left:.7rem;border-left:3px solid var(--ring);font-style:italic}
 .tabs .seg span::before{content:"";display:inline-block;width:.65rem;height:.65rem;border-radius:50%;margin-right:.5rem;background:#7a5f4c;box-shadow:0 0 0 2px var(--card)}.tabs input[value=cube]+span::before{background:#aab2b7}
@@ -105,7 +105,7 @@ dialog h3{margin:.9rem 0 .1rem}dialog p{margin:0}dialog button{margin-top:1.2rem
 <div><h3>Tlumič</h3><div class="grid"><div><label for="k_sl">Odskok</label><input id="k_sl" type="text" inputmode="decimal"></div><div><label for="k_sc">Komprese</label><input id="k_sc" type="text" inputmode="decimal"></div><div><label for="k_hb">Dorazové tlumení (HBO)</label><input id="k_hb" type="text" inputmode="decimal"></div></div></div></div></section>
 
 <section class="box"><h2>Tokeny</h2><p class="soft">Objemové vložky ve vzduchové komoře. Víc tokenů znamená tužší konec zdvihu, začátek zůstane skoro stejný.</p>
-<div class="two"><div><label for="tk_f">Vidlice (ks)</label><input id="tk_f" type="text" inputmode="numeric"><p id="tk_fn" class="soft"></p></div><div><label for="tk_s">Tlumič (<span id="tk_u"></span>)</label><input id="tk_s" type="text" inputmode="numeric" placeholder="Doplň"><p id="tk_sn" class="soft"></p></div></div>
+<div class="two up"><div><label for="tk_f">Vidlice (ks)</label><input id="tk_f" type="text" inputmode="numeric"><p id="tk_fn" class="soft"></p></div><div><label for="tk_s">Tlumič (<span id="tk_u"></span>)</label><input id="tk_s" type="text" inputmode="numeric" placeholder="Doplň"><p id="tk_sn" class="soft"></p></div></div>
 <p id="tk_w" class="warn" role="alert"></p>
 <p><b>Přidej</b>, když sag sedí, ale na velkých skocích dorážíš.</p><p><b>Uber</b>, když sag sedí, ale nikdy nevyužiješ celý zdvih.</p><p id="tkh"></p>
 <p class="soft">Měň po jednom kroku a pak znovu zkontroluj tlak a sag. Před otevřením komory vypusť všechen vzduch a postupuj podle návodu výrobce. Když si nejsi jistý, nech to na servisu.</p></section>
@@ -134,7 +134,7 @@ dialog h3{margin:.9rem 0 .1rem}dialog p{margin:0}dialog button{margin-top:1.2rem
 <p class="soft">Kliky počítej od úplně zavřené polohy: otoč po směru hodinových ručiček až na doraz, pak vracej zpět.</p>
 <p class="soft">Radon: tlak a kliky vidlice podle tabulek FOX 38, odskok tlumiče podle tabulky Float X na suspendmtb.com. Cube: tlak BoXXeru je střed rozmezí RockShox, limity BoXXeru a Vividu jsou ze suspendmtb.com. Sag podle stylu, kliky stylu Živý trail a doladění tlaku jsou orientační odhad.</p>
 <p class="soft">Maximum: Radon 140 psi vidlice a 350 psi tlumič, Cube 300 psi vidlice i tlumič. Pokud je na dílu uvedeno jiné, platí údaj na dílu.</p>
-<p class="soft">Tlak plášťů vychází z tabulky enduro-mtb.com pro šířku kolem 2,4–2,5", u Radonu je odhadem přičteno 0,2 bar za váhu e-kola. Nikdy nepřekroč maximum na plášti ani na ráfku. Rady pomocníka jsou běžná pravidla ladění.</p></section>
+<p class="soft">Tlak plášťů vychází z tabulky enduro-mtb.com pro šířku kolem 2,4–2,5", u Radonu je odhadem přičteno 0,2 bar za váhu e-kola. Nikdy nepřekroč maximum na plášti ani na ráfku. Rady pomocníka jsou běžná pravidla ladění.</p><p class="soft">Verze 0.2</p></section>
 </main>
 <dialog id="help" aria-labelledby="ht"><h2 id="ht"></h2><h3>Co to je</h3><p id="h1"></p><h3>Proč to řešit</h3><p id="h2"></p><h3>Co se stane</h3><p id="h3"></p><button id="hc" class="main" type="button">Rozumím</button></dialog>
 <script>
