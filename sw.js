@@ -1,5 +1,5 @@
-// Při každé úpravě aplikace zvyš číslo verze
-const V='radon-cube-7',FILES=['./','manifest.json','icon-180.png','icon-192.png','icon-512.png'];
+// Vygenerováno skriptem build.py, neupravuj ručně
+const V='radon-cube-a7adb4aa',FILES=['./','manifest.json','icon-180.png','icon-192.png','icon-512.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('radon-cube-')&&x!==V).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;
